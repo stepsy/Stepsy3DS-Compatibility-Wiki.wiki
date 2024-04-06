@@ -1,0 +1,2 @@
+## Summary
+it softlocks every time a new chapter starts. The music keeps on playing, but the controls become completely unresponsive. The only way around this is to import an already existing save file from your 3DS, that has already passed the new chapter screen.
