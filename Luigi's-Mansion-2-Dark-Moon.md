@@ -1,0 +1,2 @@
+## Summary
+Suffers from being one of the most hardest game to emulate. Believed to been caused by a scheduler issue. Now believe to be caused by a GPU Timing issue. In other words. You need a miracle to run this game.
