@@ -1,1 +1,1 @@
-Welcome to the Something games wiki!
+Welcome to the Something games database!!
