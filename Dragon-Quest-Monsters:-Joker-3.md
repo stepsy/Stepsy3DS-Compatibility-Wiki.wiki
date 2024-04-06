@@ -1,0 +1,2 @@
+## Summary
+Requires a legacy build of [Citra](https://web.archive.org/web/20240228063754/https://citra-emu.org/wiki/citra-legacy-builds/) to run well. Look at the `Last build before the core timing rewrite` (I hope you know how to use Wayback machine)
