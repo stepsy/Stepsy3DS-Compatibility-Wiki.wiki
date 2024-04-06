@@ -1,1 +1,1 @@
-Welcome to the Something games database!!
+Welcome to Stepsy's 3DS compatibility database
