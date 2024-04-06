@@ -1,0 +1,1 @@
+~~Several layers of sprites are not rendered correctly, notably eye colors, however this affects very little about the functionality of gameplay. Both color selection in character creation and eye colors themselves render as white.~~ (Outdated) Fixed in nightly 2090
