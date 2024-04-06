@@ -1,3 +1,4 @@
-Welcome to Stepsy's 3DS compatibility database
+Welcome to Stepsy's 3DS compatibility database.
+
 Compatibility subject to change at any time.
 Might experience stuttering in games. (That's normal)
