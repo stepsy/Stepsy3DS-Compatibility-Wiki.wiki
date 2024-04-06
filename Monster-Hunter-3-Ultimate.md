@@ -1,3 +1,4 @@
+## Summary 
 FPS has been set to 3000 by Capcom for some reason.
 ## Performance cheats
 Credits to `mikewii7`
