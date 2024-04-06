@@ -1,3 +1,4 @@
+## Summary 
 Some cutscenes are completely blurry due to gas rendering issue. Since the game renders in stereoscopic 3D, the game runs slow even on powerful hardware and you will experience another kind of blurriness in all 3D scenes, which is like ghosting but these can be fixed on game version v1.1 using cheat codes below.
 ## Performance Tweaks
 Credits to `mikewii7`
