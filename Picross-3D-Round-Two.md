@@ -1,0 +1,2 @@
+## Summary
+Picross 3D: Round 2 works very well on Citra. Apart from some FPS dips (probably mostly just shader cache generation) the only issue seems to be missing graphics on the lower screen in the level selection (**Outdated**) as of Nightly 1987. Seems to be fixed.
