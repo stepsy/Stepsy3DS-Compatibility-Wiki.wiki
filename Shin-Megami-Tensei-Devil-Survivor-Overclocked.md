@@ -1,4 +1,4 @@
 ## Summery 
 Suffers from black screen issues.
-## Solution
+### Solution
 Set `clock speed` to `45%`
