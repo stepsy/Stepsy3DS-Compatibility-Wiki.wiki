@@ -1,0 +1,2 @@
+## Summary
+Runs great on good hardware. It had an issue with fmv’s playing faster than the framerate which is unintended. But that is fixed now because of LLE DSP implementation. The cutscenes run smoothly now and slowdowns should not be expected if you have a good hardware.
