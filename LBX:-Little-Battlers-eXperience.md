@@ -1,3 +1,3 @@
 ## Summary
 Seems to work.
-DLC is unavailable due to required internet connection.
+DLC is unavailable due to not being able to connect to Nintendo server.
