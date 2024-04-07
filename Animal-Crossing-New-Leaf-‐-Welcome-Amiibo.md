@@ -1,2 +1,2 @@
 ## Summary
-Seems fine but has seen complaints of input delays.
+Seems fine but has seen reports of input delays.
