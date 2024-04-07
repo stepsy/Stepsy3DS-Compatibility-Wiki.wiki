@@ -1,0 +1,1 @@
+Seems to have no issues. Has problems with DLCs due to not being able to connect to Nintendo server.
