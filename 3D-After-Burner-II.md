@@ -1,2 +1,2 @@
 ## Summary
-Crashes when starting the game.
+Crashes when starting the game. Considered unplayable for now.
