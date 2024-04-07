@@ -1,2 +1,2 @@
 ## Summary
-Requires Wifi signals to acquire Denpa Men.
+The game cannot be played properly without a save, just like the games before it, due to requiring some form of WiFi emulation to allow for Denpa Men to be generated and caught. Alternatively you can use the PC to scan QR codes to achieve Denpa Men.
