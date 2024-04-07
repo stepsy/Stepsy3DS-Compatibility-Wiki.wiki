@@ -1,0 +1,2 @@
+## Summary
+Hatsune Miku: Project Mirai DX has very few problems. Graphically, the game may or may not suffer from minor issues, but requires mid-range hardware to obtain near full speed. It suffers from minor audio issues at times, but this does not hinder gameplay in any way. The button and touchscreen input feedback is delayed but most of the time the game detects the inputs correctly in the rhythm game.
