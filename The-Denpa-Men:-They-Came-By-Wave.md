@@ -1,2 +1,2 @@
 ## Summary
-Requires Wifi signals/Spotpass to acquire Denpa Men.
+Requires Wifi signals to acquire Denpa Men.
