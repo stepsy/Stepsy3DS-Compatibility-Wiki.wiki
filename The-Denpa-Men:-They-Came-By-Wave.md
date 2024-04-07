@@ -1,3 +1,2 @@
 ## Summary
-Requires Wifi signals/Spotpass to be playable??
-Considered Unplayable for now.
+Requires Wifi signals/Spotpass to acquire Denpa Men.
