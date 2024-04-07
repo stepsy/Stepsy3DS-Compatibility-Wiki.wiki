@@ -1,0 +1,2 @@
+## Summary
+Pokemon Picross works flawlessly. The graphics and audio are considered perfect, and the game performs well even on lower-end hardware. And now that the software keyboard is implemented, every password locked puzzle can be unlocked.
