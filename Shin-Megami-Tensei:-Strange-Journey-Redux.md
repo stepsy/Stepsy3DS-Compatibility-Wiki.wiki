@@ -1,2 +1,2 @@
 ## Summary
-Seems to be fine. ([Artwork ](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Ftqidj6mggsny.png%3Fauto%3Dwebp%26s%3D95c0ca4cf1221303d24e1cd2a6f4ad2efcdcb268) for some of the characters is inferior to the NDS version.)
+Seems to perform flawlessly.
