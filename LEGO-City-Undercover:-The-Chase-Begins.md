@@ -1,0 +1,2 @@
+## Summary
+Graphically, some textures fail to load, and it may suffer from minor audio issues at times, but this does not hinder gameplay in any way. The game consistently crashes when exiting the detective mode, postcard collection sidequest, and sometimes when changing districts on the map. for some GPUs the game fails to load the spyglasses and just crashes / freezes citra with a person crying sped up while the screen is white.
