@@ -1,0 +1,2 @@
+## Summary 
+Runs near flawlessly in Citra, although the framerate can be a little bumpy at times. Powerful hardware recommended. It have some audio issues and in-game slow downs on low end hardware, while the story parts runs perfectly.
