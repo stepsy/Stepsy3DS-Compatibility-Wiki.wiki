@@ -1,4 +1,4 @@
 ## Summary
-Seems to have audio issues with characters repeating the last line (??)
+Suffers from minor graphical glitches and minor audio glitches. The graphical glitches are almost exclusive to dialogue, where a checkerboard pattern of slightly darker squares remains in the background. No other graphical glitches occur. Dialogue has some issues where a character repeats half a second of their voice lines.
 
-Otherwise ran fine.
+Player experience: Game is playable from start to finish without workarounds, most cutscenes run slowly, but dialogue scenes are near-perfect. All textures, models, lighting effects, and animations play without fail, with the exception of dashing in dungeon. Amiibo functions exactly as intended.
