@@ -1,1 +1,1 @@
-Some sound effects appears to disappear after a while. Otherwise playable.
+Sound effects sometimes only play once, sometimes doesn’t even play at all Examples: Water in first cave doesn’t make a sound unless it’s the first time it’s played, Weapons only play their sound once, jumping doesn’t even play the sound for it same goes for hitting the top of a block. Otherwise playable.
