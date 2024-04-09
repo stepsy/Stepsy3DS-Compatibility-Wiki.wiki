@@ -1,0 +1,1 @@
+Graphically, the game suffers from minor graphical issues (e.g. Grand Wheelie sprite) otherwise it performs flawlessly.
