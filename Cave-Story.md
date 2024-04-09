@@ -1,3 +1,1 @@
-Seems fine.
-
-Playable.
+Some sound effects appears to disappear after a while. Otherwise playable.
