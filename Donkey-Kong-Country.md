@@ -1,2 +1,2 @@
 ## Summary
-Suffers from audio issues.
+Suffers from audio issues. (Enabling `LLE` audio might fix it.)
