@@ -1,2 +1,2 @@
 ## Summary
-Requires powerful hardware to obtain a meager framerate, and has broken texture forwarding, meaning it does not benefit from higher internal resolutions.
+~~Requires powerful hardware to obtain a meager framerate~~ Somewhat fixed with this [PR](https://github.com/PabloMK7/citra/pull/69), and has broken texture forwarding, meaning it does not benefit from higher internal resolutions.
