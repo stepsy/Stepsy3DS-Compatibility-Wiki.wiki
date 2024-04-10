@@ -1,2 +1,2 @@
 ## Summary
-~~Suffers from bad performance (Weird Texture Aliasing trips the Texture Cache)~~ (Somewhat fixed with the introduction of this [PR](https://github.com/PabloMK7/citra/pull/69) however some slowdowns still occurs and graphic bugs ([Grind Rails](https://web.archive.org/web/20240229192438/https://github.com/citra-emu/citra/issues/5656) are invisible.)
+~~Suffers from bad performance (Weird Texture Aliasing trips the Texture Cache)~~ Somewhat fixed with the introduction of this [PR](https://github.com/PabloMK7/citra/pull/69) however some slowdowns still occurs and graphic bugs ([Grind Rails](https://web.archive.org/web/20240229192438/https://github.com/citra-emu/citra/issues/5656) are invisible.)
