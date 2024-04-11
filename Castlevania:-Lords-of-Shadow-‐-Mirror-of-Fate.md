@@ -1,0 +1,2 @@
+## Summary
+Castlevania Lords Of Shadow - Mirror of Fate runs very slow. The game is supposed to run at 60FPS and can run at best 30FPS during actual gameplay which makes this game run at 49% and thus the game running in slow motion.
