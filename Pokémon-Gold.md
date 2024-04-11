@@ -1,1 +1,1 @@
-Has several issues. (Audio problems, failing to create a save data.) Enabling `LLE` audio might fix it. Can also [unpack](https://glazedbelmont.github.io/vcextract/) the .app rom and use a different emulator for it.
+Has several issues. (Audio problems, failing to create a save data.) Enabling `LLE` audio might fix it. Can also [unpack](https://glazedbelmont.github.io/vcextract/) the .app rom (guide from [GlazedBelmont](https://github.com/GlazedBelmont)) and use a different emulator for it.
